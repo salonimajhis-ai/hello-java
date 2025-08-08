@@ -1,0 +1,16 @@
+# Java
+*.class
+*.log
+*.ctxt
+.hs_err_pid*
+# IntelliJ
+.idea/
+*.iml
+out/
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+# macOS
+.DS_Store
